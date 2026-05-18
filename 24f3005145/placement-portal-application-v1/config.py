@@ -1,0 +1,2 @@
+ADMIN_EMAIL = 'admin123@gmail.com'
+ADMIN_PASSWORD = 'admin123'
